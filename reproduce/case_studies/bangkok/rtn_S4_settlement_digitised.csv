@@ -1,0 +1,14 @@
+# RTN Dockyard (Pom Prachul) test embankment, no-sand-drain section, surface settlement plate S4 (centreline)
+# Source: Balasubramaniam (2021) Soils and Rocks 44(4) e2021069921, Fig. 6 (same figure as Balasubramaniam et al. 2007, 16th SEAGC, Fig. 6)
+# Digitised from marker centres on a 300-dpi render of p.7 (fig/fig6_crop.png). Accuracy: +-2 day, +-1 cm (low-resolution source raster)
+# time origin = time axis of Fig. 6 (day 0 is not a stated calendar date); settlement positive downward
+day,settlement_cm
+60,0.0
+93,3.8
+116,14.8
+134,25.2
+169,31.3
+202,35.8
+232,39.9
+250,42.1
+272,44.8

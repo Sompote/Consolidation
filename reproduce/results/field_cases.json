@@ -1,0 +1,209 @@
+{
+  "mellosa": {
+    "label": "Lilla Mell\u00f6sa",
+    "n_points": 42,
+    "t_max_yr": 57.2943189596167,
+    "mass": 0.051345565749235475,
+    "Sf_mm_q0": 2084.62996941896,
+    "Heq": 6.859625318094175,
+    "cref": 1.57788,
+    "note": "t = 0 at start of loading (27 Oct 1947), ramp 25 d; Report 63 origin not stated",
+    "t50_yr_layered": 2.3548747230199547,
+    "t50_yr_equiv": 5.866769865415988,
+    "apriori_layered": {
+      "rmse_all": 319.919151788286,
+      "rmse_10yr": 372.7112124049075,
+      "rmse_10yr_constload": 553.1784417887187,
+      "ratio_at_1yr": 2.8024158629486577,
+      "ratio_at_10yr": 1.1395939862522513,
+      "ratio_at_end": 0.7395371907615262
+    },
+    "fit_full_layered": {
+      "alpha": 12.284381342299177,
+      "kappa": 0.0018094273749798741,
+      "rmse_mm": 75.77642886415676
+    },
+    "fit_time_only_layered": {
+      "alpha": 1.0,
+      "kappa": 0.539657125643021,
+      "rmse_mm": 279.92311760592156
+    },
+    "fit_10yr_layered": {
+      "alpha": 11.801050592038983,
+      "kappa": 0.0015436291956901632,
+      "rmse_mm": 97.4583253971822,
+      "forecast_rmse_after_10yr": 156.9948717752815,
+      "forecast_end_mm": 1860.6695787769684
+    },
+    "apriori_equiv": {
+      "rmse_all": 244.7643411629306,
+      "rmse_10yr": 146.50478312151648,
+      "rmse_10yr_constload": 223.72933117490757,
+      "ratio_at_1yr": 1.7198489403765087,
+      "ratio_at_10yr": 0.9734576359750976,
+      "ratio_at_end": 0.7385395367771386
+    },
+    "fit_full_equiv": {
+      "alpha": 3.0965867275256325,
+      "kappa": 0.0889418620721275,
+      "rmse_mm": 75.78578394836865
+    },
+    "fit_time_only_equiv": {
+      "alpha": 1.0,
+      "kappa": 0.9855673276707849,
+      "rmse_mm": 244.72673797286393
+    },
+    "fit_10yr_equiv": {
+      "alpha": 1.789608281567886,
+      "kappa": 0.20961282360665143,
+      "rmse_mm": 97.48095558854537,
+      "forecast_rmse_after_10yr": 166.20970095984953,
+      "forecast_end_mm": 1819.9363655271893
+    },
+    "published_single": {
+      "source": "Chang (1981)",
+      "cv": 1.262304,
+      "Hdr": 7.0,
+      "Sf_mm": 1800.0,
+      "rmse_all": 106.34018201382744
+    }
+  },
+  "mellosa_k": {
+    "label": "Lilla Mell\u00f6sa, c_v from Larsson k",
+    "n_points": 42,
+    "t_max_yr": 57.2943189596167,
+    "mass": 0.051345565749235475,
+    "Sf_mm_q0": 2084.62996941896,
+    "Heq": 7.966125951600068,
+    "cref": 0.8650420750132395,
+    "note": "t = 0 at start of loading (27 Oct 1947), ramp 25 d; Report 63 origin not stated",
+    "t50_yr_layered": 12.98472484588977,
+    "t50_yr_equiv": 14.432099533703576,
+    "apriori_layered": {
+      "rmse_all": 357.3488251007734,
+      "rmse_10yr": 135.03173054187948,
+      "rmse_10yr_constload": 94.13716497245905,
+      "ratio_at_1yr": 1.1813379138160511,
+      "ratio_at_10yr": 0.7039420855835555,
+      "ratio_at_end": 0.7057204583418373
+    },
+    "fit_full_layered": {
+      "alpha": 19.999997806646483,
+      "kappa": 0.00470306550915868,
+      "rmse_mm": 75.77653229178442
+    },
+    "fit_time_only_layered": {
+      "alpha": 1.0,
+      "kappa": 2.1874355102809178,
+      "rmse_mm": 244.98695542139845
+    },
+    "fit_10yr_layered": {
+      "alpha": 19.70309295255051,
+      "kappa": 0.0038151301421312745,
+      "rmse_mm": 97.45832705215878,
+      "forecast_rmse_after_10yr": 156.99494947038127,
+      "forecast_end_mm": 1860.6704979678523
+    },
+    "apriori_equiv": {
+      "rmse_all": 385.179235656014,
+      "rmse_10yr": 151.43171699227634,
+      "rmse_10yr_constload": 110.44246158528398,
+      "ratio_at_1yr": 1.1214089835914351,
+      "ratio_at_10yr": 0.6721618223584822,
+      "ratio_at_end": 0.6953682139316019
+    },
+    "fit_full_equiv": {
+      "alpha": 3.0965782410574567,
+      "kappa": 0.21879574955752112,
+      "rmse_mm": 75.78578394836079
+    },
+    "fit_time_only_equiv": {
+      "alpha": 1.0,
+      "kappa": 2.4246853104810917,
+      "rmse_mm": 244.72673806408233
+    },
+    "fit_10yr_equiv": {
+      "alpha": 1.9706272419239144,
+      "kappa": 0.42526327350197485,
+      "rmse_mm": 97.48095239740236,
+      "forecast_rmse_after_10yr": 161.18518815244903,
+      "forecast_end_mm": 1839.3692845881803
+    },
+    "published_single": {
+      "source": "Chang (1981)",
+      "cv": 1.262304,
+      "Hdr": 7.0,
+      "Sf_mm": 1800.0,
+      "rmse_all": 106.34018201382744
+    }
+  },
+  "skaedeby": {
+    "label": "Sk\u00e5-Edeby",
+    "n_points": 42,
+    "t_max_yr": 44.610814510609174,
+    "mass": 0.033715,
+    "Sf_mm_q0": 910.3050000000001,
+    "Heq": 5.160080909044973,
+    "cref": 0.41,
+    "note": "t = 0 on 31 May 1957, ramp about 30 d",
+    "t50_yr_layered": 17.113896772544607,
+    "t50_yr_equiv": 12.77619672188035,
+    "apriori_layered": {
+      "rmse_all": 324.65262755965796,
+      "rmse_10yr": 175.26608495171308,
+      "rmse_10yr_constload": 164.19540378288295,
+      "ratio_at_1yr": 0.47626563002346767,
+      "ratio_at_10yr": 0.4928869487089953,
+      "ratio_at_end": 0.5404277623584041
+    },
+    "fit_full_layered": {
+      "alpha": 2.573695584112799,
+      "kappa": 0.7875838561829814,
+      "rmse_mm": 11.855165459968134
+    },
+    "fit_time_only_layered": {
+      "alpha": 1.0,
+      "kappa": 4.719936383422206,
+      "rmse_mm": 182.1994796036391
+    },
+    "fit_10yr_layered": {
+      "alpha": 4.31358327530776,
+      "kappa": 0.3300233447044789,
+      "rmse_mm": 11.538609016503637,
+      "forecast_rmse_after_10yr": 33.790088692767654,
+      "forecast_end_mm": 1180.1504377867616
+    },
+    "apriori_equiv": {
+      "rmse_all": 287.0240715989356,
+      "rmse_10yr": 133.4610994900769,
+      "rmse_10yr_constload": 114.3856654242341,
+      "ratio_at_1yr": 0.7349227482903213,
+      "ratio_at_10yr": 0.5798546365228245,
+      "ratio_at_end": 0.5653852182803523
+    },
+    "fit_full_equiv": {
+      "alpha": 5.792937556114899,
+      "kappa": 0.11100867289915904,
+      "rmse_mm": 40.547482638440854
+    },
+    "fit_time_only_equiv": {
+      "alpha": 1.0,
+      "kappa": 3.77553379912223,
+      "rmse_mm": 184.5981281483115
+    },
+    "fit_10yr_equiv": {
+      "alpha": 2.5480814096066196,
+      "kappa": 0.4482099025829098,
+      "rmse_mm": 30.744100537120378,
+      "forecast_rmse_after_10yr": 100.59207429404091,
+      "forecast_end_mm": 995.8541393294955
+    },
+    "published_single": {
+      "source": "Mesri and Huvaj-Sarihan (2009)",
+      "cv": 0.93,
+      "Hdr": 6.0,
+      "Sf_mm": 1070.0,
+      "rmse_all": 38.730737855871986
+    }
+  }
+}

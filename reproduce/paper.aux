@@ -1,0 +1,63 @@
+\newlabel{eq:terzaghi}{{1}{2}{Introduction}{equation.1.1}{}}
+\newlabel{sec:assumptions}{{2}{4}{Problem formulation}{section.2}{}}
+\newlabel{fig:problem}{{1}{5}{The layered consolidation problem in plain terms. (a) A clay column of three layers under a fill load $Q(t)$, with a drained top through which the pore water leaves (blue arrows), a sealed base, and the two rules that hold at each interface. (b) Excess pore pressure against depth at five times, computed with the solution of this paper, showing how the curves bend at the interfaces. (c) Settlement against time, the quantity used in design. Example: a 2 m crust ($c_v=5$ m$^2$/yr, $m_v=0.4\times 10^{-3}$ kPa$^{-1}$) over 4 m of soft clay ($c_v=1$ m$^2$/yr, $m_v=2.5\times 10^{-3}$ kPa$^{-1}$) and 4 m of stiffer clay ($c_v=4$ m$^2$/yr, $m_v=0.5\times 10^{-3}$ kPa$^{-1}$), with $Q=100$ kPa applied at once, so $s_\infty =1280$ mm and $t_{90}=46.3$ years}{figure.1}{}}
+\newlabel{tab:assumptions}{{1}{6}{Scope of the layered model}{table.1}{}}
+\newlabel{eq:linear}{{2}{7}{Governing balance}{equation.2.2}{}}
+\newlabel{eq:interface}{{3}{7}{Governing balance}{equation.2.3}{}}
+\newlabel{eq:bc}{{4}{7}{Governing balance}{equation.2.4}{}}
+\newlabel{eq:settlementlinear}{{5}{7}{Settlement and degree of consolidation}{equation.2.5}{}}
+\newlabel{eq:Us}{{6}{7}{Settlement and degree of consolidation}{equation.2.6}{}}
+\newlabel{eq:forcing}{{7}{8}{Settlement and degree of consolidation}{equation.2.7}{}}
+\newlabel{sec:linear}{{3}{8}{Exact solution with truncation-error bounds}{section.3}{}}
+\newlabel{eq:eigen}{{8}{8}{Spectral series and its interval}{equation.3.8}{}}
+\newlabel{eq:innerproduct}{{9}{9}{Spectral series and its interval}{equation.3.9}{}}
+\newlabel{eq:rayleigh}{{10}{9}{Spectral series and its interval}{equation.3.10}{}}
+\newlabel{eq:transfer}{{11}{9}{Spectral series and its interval}{equation.3.11}{}}
+\newlabel{eq:characteristic}{{12}{9}{Spectral series and its interval}{equation.3.12}{}}
+\newlabel{eq:two}{{13}{9}{Spectral series and its interval}{equation.3.13}{}}
+\newlabel{eq:series}{{14}{10}{Spectral series and its interval}{equation.3.14}{}}
+\newlabel{eq:weights}{{15}{10}{Spectral series and its interval}{equation.3.15}{}}
+\newlabel{eq:specinterval}{{16}{10}{Spectral series and its interval}{equation.3.16}{}}
+\newlabel{eq:handinterval}{{17}{10}{Spectral series and its interval}{equation.3.17}{}}
+\newlabel{sec:explicit}{{3.2}{10}{Explicit series without eigenvalues}{subsection.3.2}{}}
+\newlabel{eq:pathcoordinates}{{18}{11}{Explicit series without eigenvalues}{equation.3.18}{}}
+\newlabel{eq:pathpde}{{19}{11}{Explicit series without eigenvalues}{equation.3.19}{}}
+\newlabel{eq:pathreflection}{{20}{11}{Explicit series without eigenvalues}{equation.3.20}{}}
+\newlabel{eq:pathscattering}{{21}{11}{Explicit series without eigenvalues}{equation.3.21}{}}
+\newlabel{eq:pathweights}{{22}{11}{Explicit series without eigenvalues}{equation.3.22}{}}
+\newlabel{prop:explicit}{{1}{12}{Explicit multilayer solution}{proposition.1}{}}
+\newlabel{eq:pathsolution}{{23}{12}{Explicit multilayer solution}{equation.3.23}{}}
+\newlabel{eq:Ft}{{24}{12}{Explicit series without eigenvalues}{equation.3.24}{}}
+\newlabel{eq:pathsettlement}{{25}{12}{Explicit series without eigenvalues}{equation.3.25}{}}
+\newlabel{eq:pathtail}{{26}{12}{Explicit series without eigenvalues}{equation.3.26}{}}
+\newlabel{eq:frontierdefs}{{27}{13}{Explicit series without eigenvalues}{equation.3.27}{}}
+\newlabel{prop:frontier}{{2}{13}{Frontier bound}{proposition.2}{}}
+\newlabel{eq:frontier}{{28}{13}{Frontier bound}{equation.3.28}{}}
+\newlabel{sec:echoes}{{3.3}{13}{Settlement as the sum of surface echoes}{subsection.3.3}{}}
+\newlabel{eq:echo}{{29}{14}{Settlement as the sum of surface echoes}{equation.3.29}{}}
+\newlabel{sec:hybrid}{{3.4}{14}{Hybrid evaluation rule}{subsection.3.4}{}}
+\newlabel{fig:handschematic}{{2}{15}{How the hand calculation sees the two-layer example. (a) Physical column drawn as an isometric soil block with load $Q$, drained top (blue arrows show pore water leaving the surface) and sealed base (hatched impermeable slab). (b) The same column in diffusion coordinates: each layer becomes a length $\ell _i=h_i/\sqrt {c_{v,i}}$ with effusivity $e_i=m_{v,i}\sqrt {c_{v,i}}$, and the interface reflects $r$ and transmits $\tau $. (c) Echo diagram: every path starts with the direct path from the drained top. Echo 1 reflects at the interface, echo 2 crosses it, reflects at the sealed base and returns, and echo 3 reflects twice in the upper layer. The dot marks where each echo reaches the surface, with its coefficient $C$, its length $L$ and the time $L^2/36$ from which it starts to matter in Eq.~\eqref {eq:echo}. Coincident path segments are drawn slightly apart}{figure.2}{}}
+\newlabel{tab:p1verify}{{2}{16}{Bounded solution against finite differences on five profiles. The finite-difference error is the largest absolute error in $U_s$ over six time factors from $10^{-4}$ to 1, and the order is observed between 128 and 512 cells per layer. The bounded half-width is the largest half-width of the interval at a tolerance of $10^{-6}$, and the time is for all six evaluations}{table.2}{}}
+\newlabel{sec:verify}{{4}{16}{Verification and comparison with established methods}{section.4}{}}
+\newlabel{fig:p1verify}{{3}{17}{Finite-difference error against mesh refinement for the five profiles of Table~\ref {tab:p1verify}, with a second-order reference line and the tolerance to which the bounded solution is guaranteed}{figure.3}{}}
+\newlabel{sec:methodcompare}{{4.2}{17}{Comparison with conventional and advanced multilayer methods}{subsection.4.2}{}}
+\newlabel{fig:methodcompare}{{4}{18}{Conventional and advanced methods for multilayer consolidation against the bounded solution of this paper for (a) soft clay over stiffer clay, (b) a stiff crust over soft clay and (c) the eight-layer Sk\aa -Edeby column. The upper row shows the degree of settlement consolidation, and the lower row shows the absolute error against the bounded solution, with the black line marking the tolerance to which the truncation error of this paper's solution is bounded}{figure.4}{}}
+\newlabel{tab:methodcompare}{{3}{18}{Error of each method against the bounded solution for the three profiles of Figure~\ref {fig:methodcompare}. $\max |\Delta U_s|$ is the largest absolute error in the degree of settlement consolidation over $10^{-3}\leq T\leq 2$, with $T=t/(\sum _i\ell _i)^2$, and the $t_{50}$ and $t_{90}$ columns give the error in percent of the bounded times listed in the last row, positive when the method predicts slower consolidation}{table.3}{}}
+\newlabel{sec:hand}{{5}{19}{Design charts and hand calculation}{section.5}{}}
+\newlabel{eq:chartvars}{{30}{19}{Three numbers describe a two-layer column}{equation.5.30}{}}
+\newlabel{fig:handflow}{{5}{20}{The three-step chart procedure for two layers with a drained top and a sealed base}{figure.5}{}}
+\newlabel{fig:chart1}{{6}{21}{Chart 1: bounded time factors for (a) 50 and (b) 90 percent consolidation of a two-layer column with a drained top and a sealed base, against the share $f=\ell _1/(\ell _1+\ell _2)$ of the drainage path in the upper layer, for effusivity ratios $\varepsilon =e_2/e_1$ from 0.1 to 10. The horizontal line $\varepsilon =1$ is the homogeneous layer}{figure.6}{}}
+\newlabel{fig:chart2}{{7}{22}{Chart 2: bounded degree of settlement consolidation $U_s$ against the time factor $T=t/(\ell _1+\ell _2)^2$ for $\varepsilon =0.2$, 0.5, 2 and 5 and $f$ from 0.1 to 0.9, with the homogeneous curve dashed for comparison}{figure.7}{}}
+\newlabel{fig:hand}{{8}{23}{Hand calculation for the two-layer example against the 800-mode reference: the one-layer formula, Eq.~\eqref {eq:echo} with one and three surface echoes, and the one-mode intervals of Eq.~\eqref {eq:handinterval}}{figure.8}{}}
+\newlabel{sec:fieldcases}{{6}{23}{Field cases: untreated test fills on layered clay}{section.6}{}}
+\newlabel{tab:fieldsites}{{4}{24}{Field cases. Drainage is as stated by the sources, except at the Bangkok base, where it is assumed. $S_f$ is the one-dimensional primary settlement for the full load from the a priori layer parameters}{table.4}{}}
+\newlabel{fig:fieldska}{{9}{26}{Sk\aa -Edeby Area IV: measured centerline settlement against the layered and transformed-thickness solutions, a priori, calibrated to the whole record, and fitted to the first 10 years (dotted vertical line), all with load reduction by submergence. $\alpha $ multiplies every $m_v$ and $\kappa $ every $c_v$. The legend gives the root-mean-square error over the record, or over the years after 10 for the forecasts}{figure.9}{}}
+\newlabel{fig:fieldmel}{{10}{27}{Lilla Mell\"osa: measured settlement, mean of four surface markers, against the same solutions as Figure~\ref {fig:fieldska}, with an additional a priori run whose $c_v$ comes from Larsson's permeability profile instead of Chang's table. The two calibrated curves coincide}{figure.10}{}}
+\newlabel{fig:fieldbkk}{{11}{27}{RTN Dockyard, Bangkok, no-drain section. (a) Settlement of plate S4 against the layered solution with surrogate parameters, without and with the source's immediate settlement, and with $c_v$ scaled to fit. The gray line is the applied load. (b) Excess pore pressure at 7.5 m from piezometer P13 against the layered solution with laboratory and scaled $c_v$}{figure.11}{}}
+\newlabel{sec:discussion}{{7}{29}{Discussion}{section.7}{}}
+\newlabel{sec:budget}{{7.1}{29}{Error budget of a settlement-rate prediction}{subsection.7.1}{}}
+\newlabel{tab:budget}{{5}{30}{Error budget of the degree of settlement consolidation $U_s$ for the three profiles of Table~\ref {tab:methodcompare}. Each entry is the largest absolute change in $U_s$ over the test times}{table.5}{}}
+\newlabel{sec:nonlinear}{{7.2}{30}{Nonlinear compressibility with constant $c_v$}{subsection.7.2}{}}
+\newlabel{eq:davis}{{31}{30}{Nonlinear compressibility with constant $c_v$}{equation.7.31}{}}
+\newlabel{sec:paths}{{Appendix \nobreakspace  {}A}{36}{Proofs for the explicit series}{appendix.A}{}}
+\newlabel{eq:pathmatched}{{A.1}{38}{Reduction for equal effusivities}{equation.A.1}{}}

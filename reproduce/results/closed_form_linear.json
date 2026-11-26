@@ -1,0 +1,154 @@
+{
+  "cases": {
+    "one": {
+      "h": [
+        1.0
+      ],
+      "d": [
+        1.0
+      ],
+      "m": [
+        1.0
+      ],
+      "times": [
+        0.002,
+        0.02,
+        0.1,
+        0.5,
+        2.0
+      ],
+      "path_order": 17,
+      "terms": 18,
+      "tail_bound": 6.889906693119915e-13,
+      "max_deficit_error": 9.547918011776346e-15,
+      "max_linear_pressure_error": 9.547918011776346e-15,
+      "max_settlement_error": 1.4363510381087963e-15,
+      "max_interface_flux_defect": 0.0,
+      "max_boundary_defect": 1.8847921479487297e-17,
+      "matched_reduction_error": 0.0,
+      "spectral_100_140_max_difference": 0.0
+    },
+    "two": {
+      "h": [
+        0.4,
+        0.6
+      ],
+      "d": [
+        1.0,
+        0.2
+      ],
+      "m": [
+        1.0,
+        2.0
+      ],
+      "times": [
+        0.002,
+        0.02,
+        0.1,
+        0.5,
+        2.0
+      ],
+      "path_order": 58,
+      "terms": 1741,
+      "tail_bound": 5.170936611933167e-13,
+      "max_deficit_error": 1.3988810110276972e-14,
+      "max_linear_pressure_error": 1.3988810110276972e-14,
+      "max_settlement_error": 3.740063814205996e-15,
+      "max_interface_flux_defect": 1.1102230246251565e-16,
+      "max_boundary_defect": 2.220446049250313e-16,
+      "matched_reduction_error": 0.0,
+      "spectral_100_140_max_difference": 0.0
+    },
+    "four": {
+      "h": [
+        0.2,
+        0.3,
+        0.2,
+        0.3
+      ],
+      "d": [
+        1.0,
+        0.15,
+        0.6,
+        0.08
+      ],
+      "m": [
+        1.0,
+        2.0,
+        0.7,
+        1.5
+      ],
+      "times": [
+        0.002,
+        0.02,
+        0.1,
+        0.3
+      ],
+      "path_order": 41,
+      "terms": 61363,
+      "tail_bound": 2.462065968202999e-13,
+      "max_deficit_error": 1.6172545073966926e-13,
+      "max_linear_pressure_error": 1.617594946878853e-13,
+      "max_settlement_error": 1.5404344466674047e-15,
+      "max_interface_flux_defect": 5.551115123125783e-16,
+      "max_boundary_defect": 4.440892098500626e-16,
+      "matched_reduction_error": 0.0,
+      "spectral_100_140_max_difference": 1.6064927166326015e-13
+    },
+    "matched": {
+      "h": [
+        0.4,
+        0.6
+      ],
+      "d": [
+        1.0,
+        0.25
+      ],
+      "m": [
+        1.0,
+        4.0
+      ],
+      "times": [
+        0.002,
+        0.02,
+        0.1,
+        0.5,
+        2.0
+      ],
+      "path_order": 58,
+      "terms": 59,
+      "tail_bound": 4.112294527780314e-13,
+      "max_deficit_error": 1.3969381207346032e-13,
+      "max_linear_pressure_error": 1.396660564978447e-13,
+      "max_settlement_error": 5.551115123125783e-16,
+      "max_interface_flux_defect": 0.0,
+      "max_boundary_defect": 1.2052386382622844e-17,
+      "matched_reduction_error": 3.3306690738754696e-16,
+      "spectral_100_140_max_difference": 1.383337888682945e-13
+    }
+  },
+  "homogeneous_T50": 0.19673073952372183,
+  "homogeneous_T90": 0.8480854080460244,
+  "design_chart_finite_difference": {
+    "cells_per_layer": 64,
+    "max_settlement_error_by_K2": {
+      "0.1": 7.868614907258903e-05,
+      "0.3": 7.868614907170085e-05,
+      "1.0": 7.868614907104166e-05,
+      "3.0": 7.868614907125676e-05,
+      "10.0": 7.868614907181881e-05
+    }
+  },
+  "profile_panel_finite_difference_max_abs": {
+    "0.02": 0.0005375177424512545,
+    "0.1": 0.0003331780512664251,
+    "0.5": 7.5457494751352e-05,
+    "2.0": 3.56621584980954e-05
+  },
+  "protocol": "linear model; 101 points per layer; 100-mode reference, 140-mode refinement; 240 Gauss points per layer",
+  "versions": {
+    "python": "3.11.4",
+    "numpy": "2.4.6",
+    "scipy": "1.16.1"
+  }
+}

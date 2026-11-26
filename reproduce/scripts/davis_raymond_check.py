@@ -8,8 +8,8 @@ import numpy as np
 from scipy.integrate import solve_ivp
 from scipy.sparse import diags
 ROOT = Path(__file__).resolve().parents[1]
-OUT = Path(__file__).resolve().parent/'results'; OUT.mkdir(exist_ok=True)
-sys.path.insert(0, str(ROOT/'src'))
+OUT = ROOT/'results'; OUT.mkdir(exist_ok=True)
+sys.path.insert(0, str(ROOT.parent/'src'))
 from terzaghi_layered import Column, Layer
 
 def run(h, cv, Cc, e0, s0, ds, base='sealed', cells=200):

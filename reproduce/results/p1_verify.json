@@ -1,0 +1,181 @@
+{
+ "P1": {
+  "label": "Homogeneous, 1 layer",
+  "n_layers": 1,
+  "base": "sealed",
+  "hybrid_half_width": 1.879097081269876e-07,
+  "hybrid_err": 9.502238651482031e-08,
+  "contained": true,
+  "methods": [
+   "paths",
+   "spectral"
+  ],
+  "hybrid_seconds_7times": 0.005230859998846427,
+  "fd": [
+   {
+    "cells": 8,
+    "max_err": 0.020644245122324482,
+    "seconds": 0.02082450500165578
+   },
+   {
+    "cells": 32,
+    "max_err": 0.0054773802944166495,
+    "seconds": 0.0828968249988975
+   },
+   {
+    "cells": 128,
+    "max_err": 0.0004629791991922084,
+    "seconds": 0.40490223199958564
+   },
+   {
+    "cells": 512,
+    "max_err": 2.699988844641517e-05,
+    "seconds": 1.8468511469982332
+   }
+  ],
+  "order": 2.049961012788809
+ },
+ "P2": {
+  "label": "Soft over stiffer, 2 layers",
+  "n_layers": 2,
+  "base": "sealed",
+  "hybrid_half_width": 2.2820621156660614e-07,
+  "hybrid_err": 1.454204353046329e-07,
+  "contained": true,
+  "methods": [
+   "paths",
+   "spectral"
+  ],
+  "hybrid_seconds_7times": 0.005744182999478653,
+  "fd": [
+   {
+    "cells": 8,
+    "max_err": 0.015588998863473737,
+    "seconds": 0.02150741600053152
+   },
+   {
+    "cells": 32,
+    "max_err": 0.0034738769881329304,
+    "seconds": 0.08682501899966155
+   },
+   {
+    "cells": 128,
+    "max_err": 0.0001824597020027921,
+    "seconds": 0.3963011119994917
+   },
+   {
+    "cells": 512,
+    "max_err": 1.1193241887010041e-05,
+    "seconds": 2.3182893929988495
+   }
+  ],
+  "order": 2.0134390088747747
+ },
+ "P3": {
+  "label": "Crust over soft, 2 layers",
+  "n_layers": 2,
+  "base": "sealed",
+  "hybrid_half_width": 1.5141200743196137e-07,
+  "hybrid_err": 6.739883570694438e-08,
+  "contained": true,
+  "methods": [
+   "paths",
+   "spectral"
+  ],
+  "hybrid_seconds_7times": 0.012200393997773062,
+  "fd": [
+   {
+    "cells": 8,
+    "max_err": 0.0015986851625677256,
+    "seconds": 0.023002696001640288
+   },
+   {
+    "cells": 32,
+    "max_err": 0.00010003159147869978,
+    "seconds": 0.0959987500027637
+   },
+   {
+    "cells": 128,
+    "max_err": 6.2523713278417326e-06,
+    "seconds": 0.42170185999930254
+   },
+   {
+    "cells": 512,
+    "max_err": 3.9077495278538876e-07,
+    "seconds": 2.303055509000842
+   }
+  ],
+  "order": 1.9999967792036053
+ },
+ "P4": {
+  "label": "High contrast, 4 layers",
+  "n_layers": 4,
+  "base": "sealed",
+  "hybrid_half_width": 6.558608882604317e-07,
+  "hybrid_err": 8.583693136485215e-08,
+  "contained": true,
+  "methods": [
+   "paths",
+   "spectral"
+  ],
+  "hybrid_seconds_7times": 0.04246938099822728,
+  "fd": [
+   {
+    "cells": 8,
+    "max_err": 0.0027459541946304802,
+    "seconds": 0.022081956998590613
+   },
+   {
+    "cells": 32,
+    "max_err": 0.0001910566977822506,
+    "seconds": 0.09412411999801407
+   },
+   {
+    "cells": 128,
+    "max_err": 1.1967788743412477e-05,
+    "seconds": 0.47179257400057395
+   },
+   {
+    "cells": 512,
+    "max_err": 7.480832086639855e-07,
+    "seconds": 2.937619863998407
+   }
+  ],
+  "order": 1.9999070274762847
+ },
+ "P5": {
+  "label": "Sk\u00e5-Edeby, 8 layers, drained base",
+  "n_layers": 8,
+  "base": "drained",
+  "hybrid_half_width": 9.160014496157123e-07,
+  "hybrid_err": 7.551391965274212e-07,
+  "contained": true,
+  "methods": [
+   "spectral"
+  ],
+  "hybrid_seconds_7times": 0.0015777299995534122,
+  "fd": [
+   {
+    "cells": 8,
+    "max_err": 0.0006006897548530427,
+    "seconds": 0.02078764099860564
+   },
+   {
+    "cells": 32,
+    "max_err": 3.2654941063511855e-05,
+    "seconds": 0.09272200499981409
+   },
+   {
+    "cells": 128,
+    "max_err": 2.028854748745146e-06,
+    "seconds": 0.5270059590002347
+   },
+   {
+    "cells": 512,
+    "max_err": 1.2675017412033807e-07,
+    "seconds": 3.9112806390003243
+   }
+  ],
+  "order": 2.0003029740489087
+ }
+}

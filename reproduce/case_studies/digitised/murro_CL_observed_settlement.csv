@@ -1,0 +1,27 @@
+# Source: Aalto, Vepsalainen & Ravaska (2005) ICSMGE Osaka, Fig. 6 'Obs' series (vector chart; filled-square markers extracted from PDF).
+# Calibration from tick-label centres (0..10 a; 0..1000 mm) -> +-3 mm, +-0.02 a. Time origin as plotted by the source (not defined in text).
+t_years,settlement_mm
+0.019,118
+0.094,168
+0.237,255
+0.381,289
+0.569,331
+0.727,362
+0.832,372
+0.923,392
+1.013,398
+1.081,411
+1.247,425
+1.457,455
+1.570,470
+2.067,508
+2.451,543
+2.700,560
+3.099,598
+3.596,625
+4.342,662
+5.381,700
+6.413,743
+7.369,774
+8.371,800
+10.487,862

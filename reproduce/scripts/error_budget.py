@@ -6,8 +6,8 @@ import json, sys
 from pathlib import Path
 import numpy as np
 ROOT = Path(__file__).resolve().parents[1]
-OUT = Path(__file__).resolve().parent/'results'; OUT.mkdir(exist_ok=True)
-sys.path.insert(0, str(ROOT/'src'))
+OUT = ROOT/'results'; OUT.mkdir(exist_ok=True)
+sys.path.insert(0, str(ROOT.parent/'src'))
 from terzaghi_layered import Column, Layer
 from terzaghi_layered.model import Case, LoadStage
 import terzaghi_layered.core as core

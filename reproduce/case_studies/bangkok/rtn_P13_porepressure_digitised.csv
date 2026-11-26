@@ -1,0 +1,24 @@
+# RTN Dockyard test embankment, no-sand-drain section, piezometer P13 at 7.5 m depth (absolute pore pressure)
+# Source: Balasubramaniam (2021) Soils and Rocks 44(4) e2021069921, Fig. 4a. Digitised from marker centres (fig/fig4a_crop.png)
+# Accuracy: +-2 day, +-1.5 kPa. Observation-well (hydrostatic reference) at 7.5 m read 66-76 kPa over the same period (Fig. 4a)
+day,u_kPa
+20,78.1
+40,83.8
+50,86.7
+68,79.0
+84,79.0
+98,82.2
+107,87.5
+116,95.0
+129,98.0
+141,96.9
+156,98.0
+167,94.7
+189,95.0
+203,103.3
+215,110.5
+227,117.0
+239,117.7
+250,117.4
+266,116.2
+289,115.5

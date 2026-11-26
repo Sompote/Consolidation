@@ -17,7 +17,7 @@
   "t50": 26.662632539136528,
   "t90": 97.25485032435707,
   "root_sensitivity_per_1e4_looser": 4.0775605114617974e-11,
-  "spectral_vs_explicit_max": 9.102198161858865e-13,
+  "spectral_vs_explicit_max": 9.10108793883424e-13,
   "overlap_points": 80,
   "ramp_40_vs_640_dU": 0.00018114050321649426,
   "cv_x1.5_dU_at_t50": 0.13111783100396246,

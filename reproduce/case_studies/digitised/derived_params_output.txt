@@ -1,0 +1,59 @@
+=== Lilla Mellosa (Vasby) undrained fill: 30x30 m base, 22.5x22.5 m top (2.5 m high, slopes 1:1.5)
+Chang (1981) Table 1 layers; I for uniform 30x30 m square (upper bound) and 22.5x22.5 (lower bound)
+I    z_mid= 1.10 m  I(30x30)=1.000  I(22.5x22.5)=0.999
+IIa  z_mid= 3.00 m  I(30x30)=0.994  I(22.5x22.5)=0.987
+IIb  z_mid= 4.75 m  I(30x30)=0.979  I(22.5x22.5)=0.954
+IIc  z_mid= 6.50 m  I(30x30)=0.951  I(22.5x22.5)=0.901
+III  z_mid= 9.20 m  I(30x30)=0.886  I(22.5x22.5)=0.791
+IVa  z_mid=11.45 m  I(30x30)=0.818  I(22.5x22.5)=0.692
+IVb  z_mid=12.65 m  I(30x30)=0.778  I(22.5x22.5)=0.641
+Chang Table 1 unit conversions (m_v m2/t -> m2/MN ; c_v cm2/s -> m2/yr):
+I    m_v=5.10 m2/MN   c_v=5.37 m2/yr   k=c_v*m_v*gw=8.50e-09 m/s
+IIa  m_v=5.10 m2/MN   c_v=2.05 m2/yr   k=c_v*m_v*gw=3.25e-09 m/s
+IIb  m_v=3.77 m2/MN   c_v=0.63 m2/yr   k=c_v*m_v*gw=7.40e-10 m/s
+IIc  m_v=3.57 m2/MN   c_v=0.63 m2/yr   k=c_v*m_v*gw=7.00e-10 m/s
+III  m_v=3.26 m2/MN   c_v=1.58 m2/yr   k=c_v*m_v*gw=1.60e-09 m/s
+IVa  m_v=2.65 m2/MN   c_v=2.84 m2/yr   k=c_v*m_v*gw=2.34e-09 m/s
+IVb  m_v=2.85 m2/MN   c_v=2.84 m2/yr   k=c_v*m_v*gw=2.52e-09 m/s
+
+=== Skå-Edeby undrained circular fill, D=35 m base (1.5 m high, slopes 1:1.5 -> top D=30.5 m), q=27 kPa
+ 0.0- 1.0 m  s_v0=  7.0 kPa  I=1.000  [1D q=27] d_sigma= 27.0  eps= 0.27%  m_v= 0.100 m2/MN  c_v=29.422 m2/yr
+ 0.0- 1.0 m  s_v0=  7.0 kPa  I=1.000  [Bouss. ] d_sigma= 27.0  eps= 0.27%  m_v= 0.100 m2/MN  c_v=29.422 m2/yr
+ 1.0- 1.5 m  s_v0= 15.1 kPa  I=1.000  [1D q=27] d_sigma= 27.0  eps= 2.34%  m_v= 0.867 m2/MN  c_v= 3.378 m2/yr
+ 1.0- 1.5 m  s_v0= 15.1 kPa  I=1.000  [Bouss. ] d_sigma= 27.0  eps= 2.34%  m_v= 0.865 m2/MN  c_v= 3.383 m2/yr
+ 1.5- 3.0 m  s_v0= 19.4 kPa  I=0.998  [1D q=27] d_sigma= 27.0  eps= 9.28%  m_v= 3.437 m2/MN  c_v= 0.580 m2/yr
+ 1.5- 3.0 m  s_v0= 19.4 kPa  I=0.998  [Bouss. ] d_sigma= 26.9  eps= 9.26%  m_v= 3.439 m2/MN  c_v= 0.580 m2/yr
+ 3.0- 5.0 m  s_v0= 27.8 kPa  I=0.989  [1D q=27] d_sigma= 27.0  eps=10.25%  m_v= 3.796 m2/MN  c_v= 0.407 m2/yr
+ 3.0- 5.0 m  s_v0= 27.8 kPa  I=0.989  [Bouss. ] d_sigma= 26.7  eps=10.17%  m_v= 3.808 m2/MN  c_v= 0.405 m2/yr
+ 5.0- 7.0 m  s_v0= 38.0 kPa  I=0.966  [1D q=27] d_sigma= 27.0  eps=10.18%  m_v= 3.772 m2/MN  c_v= 0.354 m2/yr
+ 5.0- 7.0 m  s_v0= 38.0 kPa  I=0.966  [Bouss. ] d_sigma= 26.1  eps= 9.88%  m_v= 3.790 m2/MN  c_v= 0.352 m2/yr
+ 7.0- 9.0 m  s_v0= 49.8 kPa  I=0.928  [1D q=27] d_sigma= 27.0  eps= 8.47%  m_v= 3.136 m2/MN  c_v= 0.426 m2/yr
+ 7.0- 9.0 m  s_v0= 49.8 kPa  I=0.928  [Bouss. ] d_sigma= 25.1  eps= 7.85%  m_v= 3.132 m2/MN  c_v= 0.426 m2/yr
+ 9.0-11.0 m  s_v0= 61.8 kPa  I=0.878  [1D q=27] d_sigma= 27.0  eps= 6.34%  m_v= 2.347 m2/MN  c_v= 0.507 m2/yr
+ 9.0-11.0 m  s_v0= 61.8 kPa  I=0.878  [Bouss. ] d_sigma= 23.7  eps= 5.51%  m_v= 2.327 m2/MN  c_v= 0.512 m2/yr
+11.0-12.0 m  s_v0= 72.1 kPa  I=0.834  [1D q=27] d_sigma= 27.0  eps= 5.12%  m_v= 1.898 m2/MN  c_v= 0.559 m2/yr
+11.0-12.0 m  s_v0= 72.1 kPa  I=0.834  [Bouss. ] d_sigma= 22.5  eps= 4.21%  m_v= 1.871 m2/MN  c_v= 0.568 m2/yr
+
+=== Haarajoki 35840: crest 8 m (b=4), H=3.0 m, slopes 1:2 (a=6 m), gamma_fill=21 -> q=63 kPa
+1    0.0- 1.0 m s_v0=  3.6 s_p= 80.1 [1D q=63] d_sigma= 63.0 eps= 0.73% m_v= 0.116 m2/MN
+1    0.0- 1.0 m s_v0=  3.6 s_p= 80.1 [Osterb.] d_sigma= 63.0 eps= 0.73% m_v= 0.116 m2/MN
+2    1.0- 2.0 m s_v0= 10.8 s_p= 70.8 [1D q=63] d_sigma= 63.0 eps= 1.07% m_v= 0.170 m2/MN
+2    1.0- 2.0 m s_v0= 10.8 s_p= 70.8 [Osterb.] d_sigma= 62.6 eps= 1.03% m_v= 0.164 m2/MN
+3a   2.0- 3.0 m s_v0= 16.5 s_p= 54.5 [1D q=63] d_sigma= 63.0 eps=13.89% m_v= 2.205 m2/MN
+3a   2.0- 3.0 m s_v0= 16.5 s_p= 54.5 [Osterb.] d_sigma= 61.6 eps=13.27% m_v= 2.155 m2/MN
+3b   3.0- 4.0 m s_v0= 20.7 s_p= 54.7 [1D q=63] d_sigma= 63.0 eps=15.34% m_v= 2.434 m2/MN
+3b   3.0- 4.0 m s_v0= 20.7 s_p= 54.7 [Osterb.] d_sigma= 59.7 eps=13.97% m_v= 2.340 m2/MN
+3c   4.0- 5.0 m s_v0= 24.9 s_p= 54.9 [1D q=63] d_sigma= 63.0 eps=16.73% m_v= 2.656 m2/MN
+3c   4.0- 5.0 m s_v0= 24.9 s_p= 54.9 [Osterb.] d_sigma= 57.3 eps=14.45% m_v= 2.521 m2/MN
+4    5.0- 7.0 m s_v0= 31.1 s_p= 55.1 [1D q=63] d_sigma= 63.0 eps=14.07% m_v= 2.233 m2/MN
+4    5.0- 7.0 m s_v0= 31.1 s_p= 55.1 [Osterb.] d_sigma= 53.2 eps=11.28% m_v= 2.122 m2/MN
+5    7.0-10.0 m s_v0= 43.1 s_p= 64.1 [1D q=63] d_sigma= 63.0 eps=10.24% m_v= 1.625 m2/MN
+5    7.0-10.0 m s_v0= 43.1 s_p= 64.1 [Osterb.] d_sigma= 46.1 eps= 6.83% m_v= 1.480 m2/MN
+6   10.0-12.0 m s_v0= 56.1 s_p= 84.6 [1D q=63] d_sigma= 63.0 eps=12.80% m_v= 2.031 m2/MN
+6   10.0-12.0 m s_v0= 56.1 s_p= 84.6 [Osterb.] d_sigma= 40.0 eps= 5.02% m_v= 1.254 m2/MN
+7   12.0-15.0 m s_v0= 69.1 s_p=102.6 [1D q=63] d_sigma= 63.0 eps= 8.78% m_v= 1.394 m2/MN
+7   12.0-15.0 m s_v0= 69.1 s_p=102.6 [Osterb.] d_sigma= 34.9 eps= 0.86% m_v= 0.247 m2/MN
+8   15.0-18.0 m s_v0= 86.1 s_p=103.1 [1D q=63] d_sigma= 63.0 eps= 5.69% m_v= 0.903 m2/MN
+8   15.0-18.0 m s_v0= 86.1 s_p=103.1 [Osterb.] d_sigma= 30.1 eps= 1.94% m_v= 0.647 m2/MN
+9   18.0-22.0 m s_v0=109.8 s_p=110.8 [1D q=63] d_sigma= 63.0 eps= 1.86% m_v= 0.294 m2/MN
+9   18.0-22.0 m s_v0=109.8 s_p=110.8 [Osterb.] d_sigma= 25.7 eps= 0.84% m_v= 0.328 m2/MN

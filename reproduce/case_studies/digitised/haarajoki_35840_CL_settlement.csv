@@ -1,0 +1,21 @@
+date,t_days_from_1997-08-01,settlement_mm,note
+1997-08-01,0,0,"first plotted point (0 mm), marker overlapped"
+1997-08-13,12,23.5,
+1997-08-20,19,57.0,
+1997-08-30,29,75.5,
+1997-09-03,33,85.6,
+1997-09-24,54,107.4,
+1997-10-27,87,132.6,
+1997-12-23,144,169.5,
+1998-02-23,206,196.3,
+1998-05-21,293,224.8,
+1998-08-19,383,243.3,
+1998-11-30,486,266.8,
+1999-02-21,569,285.2,
+1999-05-22,659,302.0,
+1999-08-25,754,317.1,
+2000-02-22,935,351.5,marker partly hidden; centre of visible part
+2000-08-22,1117,373.3,marker partly hidden; centre of visible part
+2001-02-23,1302,398.5,marker partly hidden; centre of visible part
+2001-08-23,1483,415.3,marker partly hidden; centre of visible part
+2002-09-23,1879,458.9,marker partly hidden; centre of visible part

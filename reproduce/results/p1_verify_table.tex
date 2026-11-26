@@ -1,0 +1,15 @@
+\begin{tabular}{lcrrrrrrr}
+\toprule
+Profile & Base & \multicolumn{4}{c}{Finite differences, max.\ $|\Delta U_s|$} & Order & \multicolumn{2}{c}{Certified solution} \\
+\cmidrule(lr){3-6}\cmidrule(lr){8-9}
+ & & 8 & 32 & 128 & 512 cells & & half-width & time (ms) \\
+\midrule
+Homogeneous, 1 layer & sealed & $2.1\times10^{-2}$ & $5.5\times10^{-3}$ & $4.6\times10^{-4}$ & $2.7\times10^{-5}$ & 2.05 & $1.9\times10^{-7}$ & 5 \\
+Soft over stiffer, 2 layers & sealed & $1.6\times10^{-2}$ & $3.5\times10^{-3}$ & $1.8\times10^{-4}$ & $1.1\times10^{-5}$ & 2.01 & $2.3\times10^{-7}$ & 6 \\
+Crust over soft, 2 layers & sealed & $1.6\times10^{-3}$ & $1.0\times10^{-4}$ & $6.3\times10^{-6}$ & $3.9\times10^{-7}$ & 2.00 & $1.5\times10^{-7}$ & 12 \\
+High contrast, 4 layers & sealed & $2.7\times10^{-3}$ & $1.9\times10^{-4}$ & $1.2\times10^{-5}$ & $7.5\times10^{-7}$ & 2.00 & $6.6\times10^{-7}$ & 42 \\
+Sk\aa -Edeby, 8 layers, drained base & drained & $6.0\times10^{-4}$ & $3.3\times10^{-5}$ & $2.0\times10^{-6}$ & $1.3\times10^{-7}$ & 2.00 & $9.2\times10^{-7}$ & 2 \\
+\midrule
+FD time at 512 cells (s) & & \multicolumn{4}{l}{1.8, 2.3, 2.3, 2.9, 3.9} & & & \\
+\bottomrule
+\end{tabular}
